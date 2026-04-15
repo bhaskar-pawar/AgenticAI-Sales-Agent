@@ -1,0 +1,16 @@
+sku,name,category,price,attributes
+P0001,Product_1,Electronics,3499,size:M;color:blue
+P0002,Product_2,Shoes,799,size:M;color:blue
+P0003,Product_3,Accessories,1999,size:M;color:blue
+P0004,Product_4,Accessories,799,size:M;color:blue
+P0005,Product_5,Shoes,3499,size:M;color:blue
+P0006,Product_6,Accessories,1299,size:M;color:blue
+P0007,Product_7,Clothing,3499,size:M;color:blue
+P0008,Product_8,Shoes,1299,size:M;color:blue
+P0009,Product_9,Shoes,499,size:M;color:blue
+P0010,Product_10,Shoes,1299,size:M;color:blue
+P0011,Product_11,Clothing,3499,size:M;color:blue
+P0012,Product_12,Clothing,1299,size:M;color:blue
+P0013,Product_13,Electronics,499,size:M;color:blue
+P0014,Product_14,Clothing,1299,size:M;color:blue
+P0015,Product_15,Electronics,1299,size:M;color:blue

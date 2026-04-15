@@ -1,0 +1,11 @@
+customer_id,name,age,gender,loyalty_tier,preferred_channel,past_categories
+C001,Brian,26,M,Gold,In-store,Shoes;Accessories
+C002,Maria,50,F,Bronze,Web,Electronics;Accessories
+C003,Robert,29,M,Gold,In-store,Accessories;Electronics
+C004,Jason,44,M,Bronze,MobileApp,Shoes;Electronics
+C005,Christopher,45,F,Silver,Web,Electronics;Clothing
+C006,Taylor,18,M,Gold,Web,Electronics;Shoes
+C007,Robert,36,F,Bronze,In-store,Accessories;Shoes
+C008,Laura,38,M,Bronze,In-store,Accessories;Shoes
+C009,Jennifer,55,F,Gold,MobileApp,Accessories;Shoes
+C010,Krista,46,F,Gold,MobileApp,Clothing;Electronics
